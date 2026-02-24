@@ -18,6 +18,7 @@
         
         <a href="/login">Login</a>
       <% else %>
+        <% @user=User.find_by({"id" => session["user+id"]})%>
         <a href="/logout">Logout</a>
       <% end %>
     </p>
